@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>খেলা লাইভ — লাইভ স্কোর, সময়সূচি ও লাইভ টিভি</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="logo">⚽</span><div><h1>খেলা লাইভ</h1><p>লাইভ স্কোর • সময়সূচি • লাইভ টিভি</p></div></div>
+  <div class="top-actions">
+    <button id="refreshBtn" class="btn ghost" type="button">↻ রিফ্রেশ</button>
+    <button id="adminBtn" class="btn" type="button">অ্যাডমিন</button>
+  </div>
+</header>
+
+<div class="top-strip">
+  <a class="tg-top" href="https://t.me/RuhulHoqueOfficial" target="_blank" rel="noreferrer">✈ Telegram চ্যানেল</a>
+  <span class="dev-top">ডেভেলপার রুহুল হক</span>
+</div>
+
+<!-- Monetag Direct Link — বিজ্ঞাপন (লিংক বসানো হলে দেখা যাবে) -->
+<a class="ad-box" data-monetag href="#" target="_blank" rel="noreferrer">📢 Sponsor — চাপ দিন</a>
+
+<nav class="tabs" id="tabs" aria-label="ক্যাটাগরি"></nav>
+
+<main class="wrap">
+  <p id="liveNote" class="live-note">এই পেজটি প্রতি ৩০ সেকেন্ডে নিজে নিজে নতুন তথ্য নিয়ে আসে। অ্যাডমিন কিছু বদলালে সবাই এখানে দেখতে পাবে।</p>
+
+  <section id="liveSection">
+    <h2>এখন লাইভ</h2>
+    <div id="liveList" class="cards"></div>
+  </section>
+
+  <section>
+    <h2>ক্যাটাগরি</h2>
+    <div id="catGrid" class="grid"></div>
+  </section>
+
+  <section id="tvSection">
+    <h2>📺 Live TV</h2>
+    <p class="muted">দেশ অনুযায়ী চ্যানেল — প্রথমে বাংলাদেশ, তারপর ভারত, তারপর অন্যান্য দেশ। প্রতিটি দেশে আগে খবরের চ্যানেল, তারপর খেলাধুলা, তারপর সাধারণ। চ্যানেলের নামে চাপ দিলে উপরে প্লেয়ারে চলবে — তবে শুধু সেই চ্যানেলের অফিসিয়াল লিংক থাকলে। অফিসিয়াল YouTube লাইভ ভেতরেই চলবে, অন্য অফিসিয়াল সাইট না চললে “অফিসিয়াল পেজে খুলুন” চাপুন।</p>
+
+    <div id="playerWrap" class="player hidden">
+      <div class="row between"><span><b id="playerTitle"></b> <span class="badge">LIVE</span></span><button id="playerClose" class="btn small ghost" type="button">✕ বন্ধ</button></div>
+      <div id="playerBox" class="player-box"></div>
+      <div class="row player-nav">
+        <button id="prevCh" class="btn small" type="button">← আগের চ্যানেল</button>
+        <button id="nextCh" class="btn small" type="button">পরের চ্যানেল →</button>
+        <button id="playerFull" class="btn small" type="button">⛶ বড় করুন</button>
+        <a id="playerOpen" class="btn small ghost" href="#" target="_blank" rel="noreferrer">অফিসিয়াল পেজে খুলুন ↗</a>
+      </div>
+      <p id="playerNote" class="muted small"></p>
+    </div>
+
+    <input id="tvSearch" class="tv-search" type="search" placeholder="🔍 চ্যানেল খুঁজুন...">
+    <div id="tvList"></div>
+  </section>
+
+  <!-- Monetag Direct Link — Live TV-র নিচে বিজ্ঞাপন -->
+  <a class="ad-box" data-monetag href="#" target="_blank" rel="noreferrer">📢 Sponsor — চাপ দিন</a>
+
+  <section>
+    <h2>আসন্ন ম্যাচ</h2>
+    <div id="upcomingList" class="cards"></div>
+  </section>
+
+  <section>
+    <h2>ফলাফল</h2>
+    <div id="resultList" class="cards"></div>
+  </section>
+
+  <section>
+    <h2>কোথায় দেখবেন — অফিসিয়াল লিংক</h2>
+    <div id="linkList" class="cards"></div>
+  </section>
+
+  <section class="guide">
+    <h2>কিভাবে ব্যবহার করবেন</h2>
+    <ol>
+      <li>উপরের ট্যাব থেকে খেলা বেছে নিন — সব খেলা, ফুটবল, ক্রিকেট, বাস্কেটবল, মোটরস্পোর্ট, বক্সিং বা Live TV।</li>
+      <li>লাইভ ম্যাচের স্কোর এখানেই দেখা যাবে; অ্যাডমিন স্কোর বদলালে পেজটি নিজে নিজে আপডেট হবে।</li>
+      <li>Live TV-তে চ্যানেলের নামে চাপ দিলে উপরের প্লেয়ারে চলবে — শুধু অফিসিয়াল লিংক থাকলে। লিংক না থাকলে “অফিসিয়াল লিংক এখনো যোগ হয়নি” লেখা থাকবে।</li>
+      <li>অ্যাডমিন হতে উপরের “অ্যাডমিন” বোতামে চাপ দিন, তারপর আপনার ৪ সংখ্যার পিন দিন। পিন শুধু আপনিই জানেন — কাউকে বলবেন না।</li>
+    </ol>
+  </section>
+</main>
+
+<footer>
+  <a class="tg" href="https://t.me/RuhulHoqueOfficial" target="_blank" rel="noreferrer">✈ Telegram চ্যানেল</a>
+  <p>ডেভেলপার রুহুল হক</p>
+  <p class="muted small">এই অ্যাপে কোনো ম্যাচ সরাসরি সম্প্রচার করা হয় না। শুধু অফিসিয়াল চ্যানেলের লিংক দেওয়া হয়, আর সেই অফিসিয়াল লিংকই প্লেয়ারে চলে।</p>
+</footer>
+
+<!-- PIN modal -->
+<div id="pinModal" class="modal hidden" role="dialog" aria-modal="true">
+  <div class="modal-box">
+    <h3>অ্যাডমিন পিন দিন</h3>
+    <p class="muted">৪ সংখ্যার পিনটি শুধু আপনিই জানেন।</p>
+    <input id="pinInput" type="password" inputmode="numeric" maxlength="4" placeholder="••••" autocomplete="off">
+    <p id="pinError" class="error"></p>
+    <div class="row"><button id="pinCancel" class="btn ghost" type="button">বাতিল</button><button id="pinSubmit" class="btn" type="button">ঢুকুন</button></div>
+  </div>
+</div>
+
+<!-- Admin panel -->
+<div id="adminPanel" class="modal hidden" role="dialog" aria-modal="true">
+  <div class="modal-box wide">
+    <div class="row between"><h3>অ্যাডমিন — চালু আছে</h3><button id="adminClose" class="btn ghost" type="button">বন্ধ করুন</button></div>
+    <p class="muted">আপনি এখানে যা বদলাবেন, এই লিংক খোলা সবাই সাথে সাথে দেখতে পাবে।</p>
+
+    <h4>নতুন ম্যাচ</h4>
+    <form id="matchForm" class="form">
+      <select id="mCat" required></select>
+      <input id="mTeam1" placeholder="দল ১ (যেমন বাংলাদেশ)" required>
+      <input id="mTeam2" placeholder="দল ২ (যেমন ভারত)" required>
+      <input id="mScore1" placeholder="স্কোর ১ (খালি রাখা যাবে)">
+      <input id="mScore2" placeholder="স্কোর ২ (খালি রাখা যাবে)">
+      <select id="mStatus"><option value="upcoming">আসন্ন</option><option value="live">লাইভ</option><option value="finished">শেষ</option></select>
+      <input id="mDetail" placeholder="বিস্তারিত (যেমন ৩৫তম মিনিট / ১২তম ওভার)">
+      <input id="mLeague" placeholder="লিগ / টুর্নামেন্ট">
+      <input id="mVenue" placeholder="মাঠ / ভেন্যু">
+      <input id="mTime" placeholder="সময় (যেমন ২০২৬-১২-০৭ ১৯:০০)">
+      <button class="btn" type="submit">ম্যাচ যোগ করুন</button>
+    </form>
+    <div id="adminMatches"></div>
+
+    <h4>নতুন লিংক</h4>
+    <form id="linkForm" class="form">
+      <input id="lTitle" placeholder="নাম (যেমন অফিসিয়াল লাইভ)" required>
+      <input id="lUrl" placeholder="লিংক https:// দিয়ে শুরু হতে হবে" required>
+      <input id="lNote" placeholder="নোট (ঐচ্ছিক)">
+      <button class="btn" type="submit">লিংক যোগ করুন</button>
+    </form>
+    <div id="adminLinks"></div>
+
+    <h4>নতুন চ্যানেল</h4>
+    <form id="channelForm" class="form">
+      <input id="cName" placeholder="চ্যানেলের নাম (English-এ)" required>
+      <select id="cCountry"><option value="bangladesh">বাংলাদেশ</option><option value="india">ভারত</option><option value="other">অন্যান্য দেশ</option></select>
+      <select id="cKind"><option value="news">খবর</option><option value="sports">খেলাধুলা</option><option value="general">সাধারণ</option></select>
+      <input id="cUrl" placeholder="অফিসিয়াল লিংক (খালি রাখা যাবে)">
+      <button class="btn" type="submit">চ্যানেল যোগ করুন</button>
+    </form>
+    <p class="muted small">চ্যানেলের লিংক বদলাতে নিচের Live TV তালিকায় “লিংক বসান” চাপুন। শুধু অফিসিয়াল চ্যানেলের লিংক বসাবেন — অন্যের লাইভ স্ট্রিমের লিংক বসাবেন না।</p>
+    <div id="adminChannels"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
