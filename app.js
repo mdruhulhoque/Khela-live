@@ -60,7 +60,7 @@ function playChannel(id) {
     $('playerNote').textContent = 'অফিসিয়াল YouTube লাইভ চলছে।';
   } else if (/\.(mp4|webm|m3u8)(\?|#|$)/i.test(c.url)) {
     $('playerBox').innerHTML = `<video src="${esc(c.url)}" controls autoplay playsinline></video>`;
-    $('playerNote').textContent = 'অফিসিয়াল ভিডিও লিংক চলছে।';
+    $('playerNote').textContent = 'Live';
   } else {
     $('playerBox').innerHTML = `<iframe src="${esc(c.url)}" sandbox="allow-scripts allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe>`;
     $('playerNote').textContent = 'অফিসিয়াল পেজ ভেতরে না চললে “অফিসিয়াল পেজে খুলুন” চাপুন।';
