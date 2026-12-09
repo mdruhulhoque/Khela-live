@@ -1,0 +1,688 @@
+{
+  "categories": [
+    {
+      "icon": "football",
+      "id": 1,
+      "name": "ফুটবল",
+      "sortOrder": 1
+    },
+    {
+      "icon": "cricket",
+      "id": 2,
+      "name": "ক্রিকেট",
+      "sortOrder": 2
+    },
+    {
+      "icon": "basketball",
+      "id": 3,
+      "name": "বাস্কেটবল",
+      "sortOrder": 3
+    },
+    {
+      "icon": "motorsport",
+      "id": 4,
+      "name": "মোটরস্পোর্ট",
+      "sortOrder": 4
+    },
+    {
+      "icon": "boxing",
+      "id": 5,
+      "name": "বক্সিং",
+      "sortOrder": 5
+    }
+  ],
+  "channels": [
+    {
+      "country": "bangladesh",
+      "domain": "somoynews.tv",
+      "id": 1,
+      "kind": "news",
+      "name": "Somoy TV",
+      "note": "",
+      "sortOrder": 1,
+      "url": "https://www.youtube.com/embed/live_stream?channel=UCxHoBXkY88Tb8z1Ssj6CWsQ"
+    },
+    {
+      "country": "bangladesh",
+      "domain": "jamuna.tv",
+      "id": 2,
+      "kind": "news",
+      "name": "Jamuna TV",
+      "note": "",
+      "sortOrder": 2,
+      "url": "https://www.youtube.com/embed/live_stream?channel=UCN6sm8iHiPd0cnoUardDAnw"
+    },
+    {
+      "country": "bangladesh",
+      "domain": "ekattor.tv",
+      "id": 3,
+      "kind": "news",
+      "name": "Ekattor TV",
+      "note": "",
+      "sortOrder": 3,
+      "url": "https://www.youtube.com/embed/live_stream?channel=UCtqvtAVmad5zywaziN6CbfA"
+    },
+    {
+      "country": "bangladesh",
+      "domain": "channel24bd.tv",
+      "id": 4,
+      "kind": "news",
+      "name": "Channel 24",
+      "note": "",
+      "sortOrder": 4,
+      "url": null
+    },
+    {
+      "country": "bangladesh",
+      "domain": "news24bd.tv",
+      "id": 5,
+      "kind": "news",
+      "name": "News24",
+      "note": "",
+      "sortOrder": 5,
+      "url": null
+    },
+    {
+      "country": "bangladesh",
+      "domain": "independent24.com",
+      "id": 6,
+      "kind": "news",
+      "name": "Independent TV",
+      "note": "",
+      "sortOrder": 6,
+      "url": null
+    },
+    {
+      "country": "bangladesh",
+      "domain": "dbcnews.tv",
+      "id": 7,
+      "kind": "news",
+      "name": "DBC News",
+      "note": "",
+      "sortOrder": 7,
+      "url": null
+    },
+    {
+      "country": "bangladesh",
+      "domain": "atnnewstv.com",
+      "id": 8,
+      "kind": "news",
+      "name": "ATN News",
+      "note": "",
+      "sortOrder": 8,
+      "url": null
+    },
+    {
+      "country": "bangladesh",
+      "domain": "tsports.com.bd",
+      "id": 9,
+      "kind": "sports",
+      "name": "T Sports",
+      "note": "",
+      "sortOrder": 9,
+      "url": null
+    },
+    {
+      "country": "bangladesh",
+      "domain": "gazitv.com",
+      "id": 10,
+      "kind": "sports",
+      "name": "Gazi TV (GTV)",
+      "note": "",
+      "sortOrder": 10,
+      "url": null
+    },
+    {
+      "country": "bangladesh",
+      "domain": "btv.gov.bd",
+      "id": 11,
+      "kind": "general",
+      "name": "Bangladesh Television (BTV)",
+      "note": "",
+      "sortOrder": 11,
+      "url": null
+    },
+    {
+      "country": "bangladesh",
+      "domain": "btv.gov.bd",
+      "id": 12,
+      "kind": "general",
+      "name": "BTV World",
+      "note": "",
+      "sortOrder": 12,
+      "url": null
+    },
+    {
+      "country": "bangladesh",
+      "domain": "ntvbd.com",
+      "id": 13,
+      "kind": "general",
+      "name": "NTV",
+      "note": "",
+      "sortOrder": 13,
+      "url": null
+    },
+    {
+      "country": "bangladesh",
+      "domain": "atnbangla.tv",
+      "id": 14,
+      "kind": "general",
+      "name": "ATN Bangla",
+      "note": "",
+      "sortOrder": 14,
+      "url": null
+    },
+    {
+      "country": "bangladesh",
+      "domain": "channelionline.com",
+      "id": 15,
+      "kind": "general",
+      "name": "Channel i",
+      "note": "",
+      "sortOrder": 15,
+      "url": null
+    },
+    {
+      "country": "bangladesh",
+      "domain": "banglavision.tv",
+      "id": 16,
+      "kind": "general",
+      "name": "Banglavision",
+      "note": "",
+      "sortOrder": 16,
+      "url": null
+    },
+    {
+      "country": "bangladesh",
+      "domain": "rtvonline.com",
+      "id": 17,
+      "kind": "general",
+      "name": "RTV",
+      "note": "",
+      "sortOrder": 17,
+      "url": null
+    },
+    {
+      "country": "bangladesh",
+      "domain": "boishakhitv.com",
+      "id": 18,
+      "kind": "general",
+      "name": "Boishakhi TV",
+      "note": "",
+      "sortOrder": 18,
+      "url": null
+    },
+    {
+      "country": "bangladesh",
+      "domain": "ekushey-tv.com",
+      "id": 19,
+      "kind": "general",
+      "name": "Ekushey TV",
+      "note": "",
+      "sortOrder": 19,
+      "url": null
+    },
+    {
+      "country": "bangladesh",
+      "domain": "maasranga.tv",
+      "id": 20,
+      "kind": "general",
+      "name": "Maasranga TV",
+      "note": "",
+      "sortOrder": 20,
+      "url": null
+    },
+    {
+      "country": "bangladesh",
+      "domain": "deepto.tv",
+      "id": 21,
+      "kind": "general",
+      "name": "Deepto TV",
+      "note": "",
+      "sortOrder": 21,
+      "url": null
+    },
+    {
+      "country": "bangladesh",
+      "domain": "nagoriktv.com",
+      "id": 22,
+      "kind": "general",
+      "name": "Nagorik TV",
+      "note": "",
+      "sortOrder": 22,
+      "url": null
+    },
+    {
+      "country": "bangladesh",
+      "domain": "channel9bd.tv",
+      "id": 23,
+      "kind": "general",
+      "name": "Channel 9",
+      "note": "",
+      "sortOrder": 23,
+      "url": null
+    },
+    {
+      "country": "bangladesh",
+      "domain": "satv.tv",
+      "id": 24,
+      "kind": "general",
+      "name": "SA TV",
+      "note": "",
+      "sortOrder": 24,
+      "url": null
+    },
+    {
+      "country": "bangladesh",
+      "domain": "mohonatv.com",
+      "id": 25,
+      "kind": "general",
+      "name": "Mohona TV",
+      "note": "",
+      "sortOrder": 25,
+      "url": null
+    },
+    {
+      "country": "bangladesh",
+      "domain": "bijoy.tv",
+      "id": 26,
+      "kind": "general",
+      "name": "Bijoy TV",
+      "note": "",
+      "sortOrder": 26,
+      "url": null
+    },
+    {
+      "country": "bangladesh",
+      "domain": "asiantv.com.bd",
+      "id": 27,
+      "kind": "general",
+      "name": "Asian TV",
+      "note": "",
+      "sortOrder": 27,
+      "url": null
+    },
+    {
+      "country": "bangladesh",
+      "domain": "durontotv.com",
+      "id": 28,
+      "kind": "general",
+      "name": "Duronto TV",
+      "note": "",
+      "sortOrder": 28,
+      "url": null
+    },
+    {
+      "country": "india",
+      "domain": "tv9bangla.com",
+      "id": 29,
+      "kind": "news",
+      "name": "TV9 Bangla",
+      "note": "",
+      "sortOrder": 29,
+      "url": "https://www.youtube.com/embed/live_stream?channel=UCHCR4UFsGwd_VcDa0-a4haw"
+    },
+    {
+      "country": "india",
+      "domain": "abpananda.abplive.in",
+      "id": 30,
+      "kind": "news",
+      "name": "ABP Ananda",
+      "note": "",
+      "sortOrder": 30,
+      "url": "https://www.youtube.com/embed/live_stream?channel=UCv3rFzn-GHGtqzXiaq3sWNg"
+    },
+    {
+      "country": "india",
+      "domain": "zee24ghanta.com",
+      "id": 31,
+      "kind": "news",
+      "name": "Zee 24 Ghanta",
+      "note": "",
+      "sortOrder": 31,
+      "url": null
+    },
+    {
+      "country": "india",
+      "domain": "bengali.news18.com",
+      "id": 32,
+      "kind": "news",
+      "name": "News18 Bangla",
+      "note": "",
+      "sortOrder": 32,
+      "url": null
+    },
+    {
+      "country": "india",
+      "domain": "kolkatatv.org",
+      "id": 33,
+      "kind": "news",
+      "name": "Kolkata TV",
+      "note": "",
+      "sortOrder": 33,
+      "url": null
+    },
+    {
+      "country": "india",
+      "domain": "republicbangla.com",
+      "id": 34,
+      "kind": "news",
+      "name": "Republic Bangla",
+      "note": "",
+      "sortOrder": 34,
+      "url": "https://www.youtube.com/embed/live_stream?channel=UCajVjEHDoVn_AHsunUZz_EQ"
+    },
+    {
+      "country": "india",
+      "domain": "starsports.com",
+      "id": 35,
+      "kind": "sports",
+      "name": "Star Sports",
+      "note": "",
+      "sortOrder": 35,
+      "url": null
+    },
+    {
+      "country": "india",
+      "domain": "sonyliv.com",
+      "id": 36,
+      "kind": "sports",
+      "name": "Sony Sports",
+      "note": "",
+      "sortOrder": 36,
+      "url": null
+    },
+    {
+      "country": "india",
+      "domain": "sports18.com",
+      "id": 37,
+      "kind": "sports",
+      "name": "Sports18",
+      "note": "",
+      "sortOrder": 37,
+      "url": null
+    },
+    {
+      "country": "india",
+      "domain": "ddindia.gov.in",
+      "id": 38,
+      "kind": "sports",
+      "name": "DD Sports",
+      "note": "",
+      "sortOrder": 38,
+      "url": null
+    },
+    {
+      "country": "india",
+      "domain": "hotstar.com",
+      "id": 39,
+      "kind": "general",
+      "name": "Star Jalsha",
+      "note": "",
+      "sortOrder": 39,
+      "url": null
+    },
+    {
+      "country": "india",
+      "domain": "zee5.com",
+      "id": 40,
+      "kind": "general",
+      "name": "Zee Bangla",
+      "note": "",
+      "sortOrder": 40,
+      "url": null
+    },
+    {
+      "country": "india",
+      "domain": "voot.com",
+      "id": 41,
+      "kind": "general",
+      "name": "Colors Bangla",
+      "note": "",
+      "sortOrder": 41,
+      "url": null
+    },
+    {
+      "country": "india",
+      "domain": "sonyliv.com",
+      "id": 42,
+      "kind": "general",
+      "name": "Sony Aath",
+      "note": "",
+      "sortOrder": 42,
+      "url": null
+    },
+    {
+      "country": "india",
+      "domain": "sunnetwork.in",
+      "id": 43,
+      "kind": "general",
+      "name": "Sun Bangla",
+      "note": "",
+      "sortOrder": 43,
+      "url": null
+    },
+    {
+      "country": "india",
+      "domain": "ddindia.gov.in",
+      "id": 44,
+      "kind": "general",
+      "name": "DD Bangla",
+      "note": "",
+      "sortOrder": 44,
+      "url": null
+    },
+    {
+      "country": "india",
+      "domain": "aakashaathtv.com",
+      "id": 45,
+      "kind": "general",
+      "name": "Aakash Aath",
+      "note": "",
+      "sortOrder": 45,
+      "url": null
+    },
+    {
+      "country": "india",
+      "domain": "ruposhibangla.com",
+      "id": 46,
+      "kind": "general",
+      "name": "Ruposhi Bangla",
+      "note": "",
+      "sortOrder": 46,
+      "url": null
+    },
+    {
+      "country": "india",
+      "domain": "hotstar.com",
+      "id": 47,
+      "kind": "general",
+      "name": "Jalsha Movies",
+      "note": "",
+      "sortOrder": 47,
+      "url": null
+    },
+    {
+      "country": "india",
+      "domain": "zee5.com",
+      "id": 48,
+      "kind": "general",
+      "name": "Zee Bangla Cinema",
+      "note": "",
+      "sortOrder": 48,
+      "url": null
+    },
+    {
+      "country": "india",
+      "domain": "rbangla.com",
+      "id": 49,
+      "kind": "news",
+      "name": "R Bangla",
+      "note": "",
+      "sortOrder": 49,
+      "url": "https://www.youtube.com/embed/live_stream?channel=UCajVjEHDoVn_AHsunUZz_EQ"
+    },
+    {
+      "country": "other",
+      "domain": "espn.com",
+      "id": 50,
+      "kind": "sports",
+      "name": "ESPN",
+      "note": "",
+      "sortOrder": 50,
+      "url": null
+    },
+    {
+      "country": "other",
+      "domain": "skysports.com",
+      "id": 51,
+      "kind": "sports",
+      "name": "Sky Sports",
+      "note": "",
+      "sortOrder": 51,
+      "url": null
+    },
+    {
+      "country": "other",
+      "domain": "beinsports.com",
+      "id": 52,
+      "kind": "sports",
+      "name": "beIN Sports",
+      "note": "",
+      "sortOrder": 52,
+      "url": null
+    },
+    {
+      "country": "other",
+      "domain": "eurosport.com",
+      "id": 53,
+      "kind": "sports",
+      "name": "Eurosport",
+      "note": "",
+      "sortOrder": 53,
+      "url": null
+    },
+    {
+      "country": "other",
+      "domain": "foxsports.com",
+      "id": 54,
+      "kind": "sports",
+      "name": "Fox Sports",
+      "note": "",
+      "sortOrder": 54,
+      "url": null
+    },
+    {
+      "country": "other",
+      "domain": "supersport.com",
+      "id": 55,
+      "kind": "sports",
+      "name": "SuperSport",
+      "note": "",
+      "sortOrder": 55,
+      "url": null
+    },
+    {
+      "country": "bangladesh",
+      "domain": "desh.tv",
+      "id": 56,
+      "kind": "general",
+      "name": "Desh TV",
+      "note": "",
+      "sortOrder": 56,
+      "url": null
+    },
+    {
+      "country": "bangladesh",
+      "domain": "mytvbd.tv",
+      "id": 57,
+      "kind": "general",
+      "name": "My TV",
+      "note": "",
+      "sortOrder": 57,
+      "url": null
+    },
+    {
+      "country": "bangladesh",
+      "domain": "parliament.gov.bd",
+      "id": 58,
+      "kind": "general",
+      "name": "Sangsad TV",
+      "note": "",
+      "sortOrder": 58,
+      "url": null
+    },
+    {
+      "country": "india",
+      "domain": "discovery.com",
+      "id": 59,
+      "kind": "general",
+      "name": "Discovery Channel",
+      "note": "",
+      "sortOrder": 59,
+      "url": null
+    },
+    {
+      "country": "india",
+      "domain": "nationalgeographic.com",
+      "id": 60,
+      "kind": "general",
+      "name": "National Geographic",
+      "note": "",
+      "sortOrder": 60,
+      "url": null
+    },
+    {
+      "country": "india",
+      "domain": "animalplanet.com",
+      "id": 61,
+      "kind": "general",
+      "name": "Animal Planet",
+      "note": "",
+      "sortOrder": 61,
+      "url": null
+    },
+    {
+      "country": "india",
+      "domain": "sonyliv.com",
+      "id": 62,
+      "kind": "general",
+      "name": "Sony BBC Earth",
+      "note": "",
+      "sortOrder": 62,
+      "url": null
+    },
+    {
+      "country": "india",
+      "domain": "hotstar.com",
+      "id": 63,
+      "kind": "general",
+      "name": "Star Jalsha Movies",
+      "note": "",
+      "sortOrder": 63,
+      "url": null
+    },
+    {
+      "country": "india",
+      "domain": "jiocinema.com",
+      "id": 64,
+      "kind": "general",
+      "name": "Colors Bangla Cinema",
+      "note": "",
+      "sortOrder": 64,
+      "url": null
+    },
+    {
+      "country": "india",
+      "domain": "sangeetbangla.com",
+      "id": 65,
+      "kind": "general",
+      "name": "Sangeet Bangla",
+      "note": "",
+      "sortOrder": 65,
+      "url": null
+    }
+  ],
+  "links": [],
+  "matches": []
+}
