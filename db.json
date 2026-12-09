@@ -513,62 +513,72 @@
       "domain": "zee5.com"
     },
     {
-      "country": "other",
+      "country": "india",
       "id": 49,
-      "kind": "sports",
-      "name": "ESPN",
+      "kind": "news",
+      "name": "R Bangla",
       "note": "",
       "sortOrder": 49,
-      "url": null,
-      "domain": "espn.com"
+      "url": "https://www.youtube.com/live/3SAxyUEUJQI?si=syeRpRajOt7Ajx1M",
+      "domain": "rbangla.com"
     },
     {
       "country": "other",
       "id": 50,
       "kind": "sports",
-      "name": "Sky Sports",
+      "name": "ESPN",
       "note": "",
       "sortOrder": 50,
       "url": null,
-      "domain": "skysports.com"
+      "domain": "espn.com"
     },
     {
       "country": "other",
       "id": 51,
       "kind": "sports",
-      "name": "beIN Sports",
+      "name": "Sky Sports",
       "note": "",
       "sortOrder": 51,
       "url": null,
-      "domain": "beinsports.com"
+      "domain": "skysports.com"
     },
     {
       "country": "other",
       "id": 52,
       "kind": "sports",
-      "name": "Eurosport",
+      "name": "beIN Sports",
       "note": "",
       "sortOrder": 52,
       "url": null,
-      "domain": "eurosport.com"
+      "domain": "beinsports.com"
     },
     {
       "country": "other",
       "id": 53,
       "kind": "sports",
-      "name": "Fox Sports",
+      "name": "Eurosport",
       "note": "",
       "sortOrder": 53,
       "url": null,
-      "domain": "foxsports.com"
+      "domain": "eurosport.com"
     },
     {
       "country": "other",
       "id": 54,
       "kind": "sports",
-      "name": "SuperSport",
+      "name": "Fox Sports",
       "note": "",
       "sortOrder": 54,
+      "url": null,
+      "domain": "foxsports.com"
+    },
+    {
+      "country": "other",
+      "id": 55,
+      "kind": "sports",
+      "name": "SuperSport",
+      "note": "",
+      "sortOrder": 55,
       "url": null,
       "domain": "supersport.com"
     }
